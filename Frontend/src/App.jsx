@@ -39,7 +39,7 @@ function App() {
       setReview('AI is reviewing your code...');
 
       const response = await axios.post(
-        'http://localhost:3000/api/ai/get-response',
+        'https://ai-code-reviewer-ba4r.onrender.com',
         { code },
         { timeout: 60000 }
       );
